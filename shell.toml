@@ -1,0 +1,87 @@
+# Shell overrides for Catppuccin Mocha Mauve
+# - All borders are mauve
+# - ONLY the top bar (and its widgets) use mauve text
+# - Everything else uses normal Catppuccin Mocha foreground
+
+[bar]
+background = "#1e1e2e"
+background-alpha = 1.0
+text = "#cba6f7"          # mauve text on the top bar and its widgets only
+active = "#f38ba8"        # keep urgent/red for alerts
+scale-with-font = true
+size-horizontal = 26
+size-vertical = 28
+
+[hyprland]
+active-border = "#cba6f7"
+active-border-foreground = "#cba6f7"
+
+[controls]
+normal-color = "#cdd6f4"
+normal-border = "#cba6f7"
+normal-border-width = 1
+normal-border-alpha = 0.6
+
+hover-cursor-color = "#cdd6f4"
+hover-cursor-border = "#cba6f7"
+hover-cursor-border-width = 1
+hover-cursor-border-alpha = 0.8
+
+focus-color = "#cdd6f4"
+focus-border = "#cba6f7"
+focus-border-width = 2
+focus-border-alpha = 1.0
+
+selected-color = "#cdd6f4"
+selected-border = "#cba6f7"
+selected-border-width = 2
+selected-border-alpha = 1.0
+
+[popups]
+background = "#1e1e2e"
+background-alpha = 0.97
+text = "#cdd6f4"          # normal text
+border = "#cba6f7"
+border-alpha = 1.0
+border-width = 2
+
+[tooltip]
+background = "#181825"
+background-alpha = 0.97
+text = "#cdd6f4"
+border = "#cba6f7"
+border-alpha = 1.0
+border-width = 1
+
+[notifications]
+background = "#1e1e2e"
+background-alpha = 0.97
+text = "#cdd6f4"
+border = "#cba6f7"
+border-alpha = 1.0
+border-width = 2
+countdown = "#f38ba8"
+
+[menu]
+background = "#1e1e2e"
+text = "#cdd6f4"
+selected-background = "#313244"
+selected-text = "#cdd6f4"
+selected-border = "#cba6f7"
+selected-border-width = "0 0 0 3"
+border = "#cba6f7"
+border-alpha = 1.0
+
+[launcher]
+background = "#1e1e2e"
+text = "#cdd6f4"
+border = "#cba6f7"
+border-alpha = 1.0
+border-width = 2
+
+[lock]
+border = "#cba6f7"
+border-active = "#cba6f7"
+
+[font]
+base-size = 12

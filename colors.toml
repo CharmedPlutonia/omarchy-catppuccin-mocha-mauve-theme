@@ -1,0 +1,36 @@
+mode = "dark"
+
+# Catppuccin Mocha base with Mauve as the accent / border color
+accent = "#cba6f7"          # mauve – used for borders and bar text
+selection = "#45475a"
+muted = "#585b70"
+
+background = "#1e1e2e"       # base
+dark_background = "#181825"  # mantle
+darker_background = "#11111b" # crust
+lighter_background = "#313244" # surface0
+
+foreground = "#cdd6f4"       # text (normal UI text)
+dark_foreground = "#6c7086"  # overlay0
+light_foreground = "#bac2de" # subtext1
+bright_foreground = "#cdd6f4"
+
+# ANSI / named colors (standard Catppuccin Mocha)
+red = "#f38ba8"
+yellow = "#f9e2af"
+orange = "#fab387"
+green = "#a6e3a1"
+cyan = "#94e2d5"
+blue = "#89b4fa"
+magenta = "#f5c2e7"
+brown = "#7b5b55"
+
+bright_red = "#f38ba8"
+bright_yellow = "#f9e2af"
+bright_green = "#a6e3a1"
+bright_cyan = "#94e2d5"
+bright_blue = "#89b4fa"
+bright_magenta = "#f5c2e7"
+
+# Force Hyprland window / title borders to solid mauve
+hyprland_active_border = "#cba6f7"
