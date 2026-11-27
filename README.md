@@ -37,7 +37,7 @@ omarchy theme set catppuccin-mocha-mauve
 
 ## Backgrounds
 
-This theme ships with one background by default. 
+This theme ships with one background by default, called 'Night Bike'.
 
 ## Customization
 
