@@ -37,12 +37,7 @@ omarchy theme set catppuccin-mocha-mauve
 
 ## Backgrounds
 
-This theme does not ship wallpapers by default. Add your own:
-
-- Place images in `~/.config/omarchy/backgrounds/catppuccin-mocha-mauve/` (or the theme name that appears after install)
-- Or put them in the theme's `backgrounds/` folder before installing
-
-Cycle them with `Super + Ctrl + W`.
+This theme ships with one background by default. 
 
 ## Customization
 
