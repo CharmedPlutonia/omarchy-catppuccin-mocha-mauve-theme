@@ -13,7 +13,6 @@ Updated for Omarchy 4.6+: app icons and the titlebar Omarchy mark are forced to 
 - Mauve text restricted to the top bar (and its modules/widgets)
 - Mauve app icons and titlebar Omarchy logo (Omarchy 4.6+ icon sets)
 - Normal foreground text for the rest of the shell, menus, notifications, etc.
-- Compatible with Omarchy's theme system (colors.toml + shell.toml)
 
 ## Installation
 
