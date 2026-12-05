@@ -1,14 +1,17 @@
 # Catppuccin Mocha Mauve Theme for Omarchy
 
-A Catppuccin Mocha-based theme for [Omarchy](https://omarchy.org) that uses **mauve** (`#cba6f7`) for **all borders** (window title borders, widget borders, menus, popups, notifications, etc.).
+A Catppuccin Mocha-based theme for [Omarchy](https://omarchy.org) that uses **mauve** (`#cba6f7`) for **all borders**, the top-bar text, app icons, and the titlebar Omarchy logo.
 
 **Only the top bar and its widgets** use mauve-colored text. Everything else uses the standard Catppuccin Mocha text color (`#cdd6f4`).
+
+Updated for Omarchy 4.6+: app icons and the titlebar Omarchy mark are forced to mauve via explicit `icon_main` / `icon_mark` roles (the automatic derivation was falling back to blue because the light mauve accent was considered too close to the paper).
 
 ## Features
 
 - Full Catppuccin Mocha palette
 - Mauve accent / borders everywhere
 - Mauve text restricted to the top bar (and its modules/widgets)
+- Mauve app icons and titlebar Omarchy logo (Omarchy 4.6+ icon sets)
 - Normal foreground text for the rest of the shell, menus, notifications, etc.
 - Compatible with Omarchy's theme system (colors.toml + shell.toml)
 
@@ -41,7 +44,7 @@ This theme ships with one background by default, called 'Night Bike'.
 
 ## Customization
 
-- **colors.toml** — core palette and Hyprland border color
+- **colors.toml** — core palette, Hyprland border color, and icon roles (`icon_main`, `icon_mark`)
 - **shell.toml** — bar text color and all shell surface borders
 
 After editing, re-apply with `omarchy theme set <theme-name>`.

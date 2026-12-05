@@ -1,7 +1,7 @@
 mode = "dark"
 
 # Catppuccin Mocha base with Mauve as the accent / border color
-accent = "#cba6f7"          # mauve – used for borders and bar text
+accent = "#cba6f7"          # mauve – used for borders, bar text, and icons
 selection = "#45475a"
 muted = "#585b70"
 
@@ -22,7 +22,7 @@ orange = "#fab387"
 green = "#a6e3a1"
 cyan = "#94e2d5"
 blue = "#89b4fa"
-magenta = "#f5c2e7"
+magenta = "#cba6f7"          # set to mauve so it matches the accent (was pink)
 brown = "#7b5b55"
 
 bright_red = "#f38ba8"
@@ -30,7 +30,13 @@ bright_yellow = "#f9e2af"
 bright_green = "#a6e3a1"
 bright_cyan = "#94e2d5"
 bright_blue = "#89b4fa"
-bright_magenta = "#f5c2e7"
+bright_magenta = "#cba6f7"
 
 # Force Hyprland window / title borders to solid mauve
 hyprland_active_border = "#cba6f7"
+
+# Explicit icon roles for Omarchy 4.6+ so app icons and the titlebar Omarchy
+# logo use mauve instead of falling back to blue (accent is light enough that
+# the auto-derivation can treat it as too close to the paper).
+icon_main = "#cba6f7"
+icon_mark = "#cba6f7"
