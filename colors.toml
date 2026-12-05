@@ -2,13 +2,13 @@ mode = "dark"
 
 # Catppuccin Mocha base with Mauve as the accent / border color
 accent = "#cba6f7"          # mauve – used for borders, bar text, and icons
-selection = "#45475a"
+selection = "#1e1e2e"       # set to base so titlebar fallback uses the darker #1e1e2e
 muted = "#585b70"
 
 background = "#1e1e2e"       # base
 dark_background = "#181825"  # mantle
 darker_background = "#11111b" # crust
-lighter_background = "#313244" # surface0
+lighter_background = "#1e1e2e"  # equals background so titlebar derivation falls back to selection (#1e1e2e)
 
 foreground = "#cdd6f4"       # text (normal UI text)
 dark_foreground = "#6c7086"  # overlay0

@@ -1,10 +1,8 @@
 # Catppuccin Mocha Mauve Theme for Omarchy
 
-A Catppuccin Mocha-based theme for [Omarchy](https://omarchy.org) that uses **mauve** (`#cba6f7`) for **all borders**, the top-bar text, app icons, and the titlebar Omarchy logo.
+A Catppuccin Mocha-based theme for [Omarchy](https://omarchy.org) that uses **mauve** (`#cba6f7`) for **all borders** (window title borders, widget borders, menus, popups, notifications, etc.).
 
 **Only the top bar and its widgets** use mauve-colored text. Everything else uses the standard Catppuccin Mocha text color (`#cdd6f4`).
-
-Updated for Omarchy 4.6+: app icons and the titlebar Omarchy mark are forced to mauve via explicit `icon_main` / `icon_mark` roles (the automatic derivation was falling back to blue because the light mauve accent was considered too close to the paper).
 
 ## Features
 
@@ -13,6 +11,8 @@ Updated for Omarchy 4.6+: app icons and the titlebar Omarchy mark are forced to 
 - Mauve text restricted to the top bar (and its modules/widgets)
 - Mauve app icons and titlebar Omarchy logo (Omarchy 4.6+ icon sets)
 - Normal foreground text for the rest of the shell, menus, notifications, etc.
+- Compatible with Omarchy's theme system (colors.toml + shell.toml)
+- **Titlebar**: Background set to the darker base `#1e1e2e` (by making `lighter_background` equal the background so the titlebar derivation falls back to `selection`, which is also set to `#1e1e2e`). Window control buttons use the theme foreground (core Omarchy titlebar code hardcodes button color to `foreground`; shipping a custom `.lua` is not possible for git-installed themes).
 
 ## Installation
 
@@ -43,7 +43,7 @@ This theme ships with one background by default, called 'Night Bike'.
 
 ## Customization
 
-- **colors.toml** — core palette, Hyprland border color, and icon roles (`icon_main`, `icon_mark`)
+- **colors.toml** — core palette, icon roles (`icon_main`, `icon_mark`), Hyprland border color, and titlebar background (via the `lighter_background` / `selection` fallback used by Omarchy's titlebar setup).
 - **shell.toml** — bar text color and all shell surface borders
 
 After editing, re-apply with `omarchy theme set <theme-name>`.
